@@ -154,7 +154,7 @@ a {
 
     padding: 100px 20px;
 
-    background-image: url("../images/camion1.png");
+    background-image: url("../images/sfondo.png");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -228,6 +228,7 @@ a {
     font-size: 15px;
     font-weight: 500;
 }
+
 
 
 /* ========================================
@@ -687,7 +688,7 @@ section {
 
     background:
         linear-gradient(rgba(200, 16, 46, 0.94), rgba(200, 16, 46, 0.94)),
-        url("../images/camion1.png");
+        url("../images/sfondo.png");
 
     background-size: cover;
     background-position: center;
@@ -1638,3 +1639,28 @@ section {
     }
 
 }
+
+/* ========================================
+   HERO KSN TRASPORTI
+======================================== */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+
+    /* SFONDO STRADA */
+    background-image: url("../images/sfondo.png");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+/* Overlay scuro leggero
+   NON copre più la fotografia */
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.30);
+    z-index: 1;
+}
+
